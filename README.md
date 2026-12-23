@@ -1,6 +1,6 @@
 ### hey, im swapnil
 
-i build voice agents and the backend that keeps them working. was full stack at bolna ai (yc f25) on the voice ai platform, and wrote pipecat voice agent prompts that shipped at arrowhead.
+i build voice agents and the backend that keeps them working. was full stack at [bolna.ai](bolna.ai) (yc f25) on the voice ai platform, and wrote pipecat voice agent prompts that shipped at [arrowhead.ai](arrowhead.ai).
 
 **things worth a look**
 - [calleval](https://github.com/SwapnilChand/calleval): test a voice agent before your customers do. simulated caller, real audio calls, llm judge with quoted evidence
